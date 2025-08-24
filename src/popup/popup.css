@@ -1,0 +1,27 @@
+.popup-container {
+  font-family: Arial, sans-serif;
+  padding: 10px;
+  width: 300px;
+}
+
+.highlight-item {
+  display: flex;
+  justify-content: space-between;
+  background: #f4f4f4;
+  padding: 6px;
+  margin: 5px 0;
+  border-radius: 5px;
+}
+
+.highlight-item button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: red;
+  font-size: 16px;
+  transition: transform 0.2s ease;
+}
+
+.highlight-item button:hover {
+  transform: scale(1.2);
+}
